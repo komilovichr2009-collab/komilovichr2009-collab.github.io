@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://komilovichr2009-collab.github.io/sitemap.xml

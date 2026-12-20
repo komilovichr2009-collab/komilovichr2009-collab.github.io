@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="uz" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAT Warriors — Digital SAT tayyorgarlik platformasi | Online mashq, ball kalkulyatori</title>
+  <meta name="description" content="SAT Warriors — Digital SAT (DSAT) ga tayyorlanish uchun bepul platforma: adaptiv mashq testlari, ball simulyatori, Desmos va grammatika strategiyalari hamda shaxsiy o'quv reja. O'zbekistonlik abituriyentlar va o'qituvchilar uchun." />
+  <meta name="keywords" content="SAT Warriors, Digital SAT, DSAT, SAT tayyorgarlik, SAT mashq testlari, SAT ball kalkulyatori, SAT O'zbekiston, Desmos SAT, SAT grammatika" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#06132D" />
+  <link rel="canonical" href="https://komilovichr2009-collab.github.io/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232563EB'/%3E%3Ctext x='50' y='68' font-size='56' font-weight='800' text-anchor='middle' fill='white' font-family='Arial'%3ESW%3C/text%3E%3C/svg%3E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SAT Warriors" />
+  <meta property="og:title" content="SAT Warriors — Digital SAT tayyorgarlik platformasi" />
+  <meta property="og:description" content="SAT Warriors — Digital SAT (DSAT) ga tayyorlanish uchun bepul platforma: adaptiv mashq testlari, ball simulyatori, Desmos va grammatika strategiyalari hamda shaxsiy o'quv reja. O'zbekistonlik abituriyentlar va o'qituvchilar uchun." />
+  <meta property="og:url" content="https://komilovichr2009-collab.github.io/" />
+  <meta property="og:locale" content="uz_UZ" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="SAT Warriors — Digital SAT tayyorgarlik platformasi" />
+  <meta name="twitter:description" content="SAT Warriors — Digital SAT (DSAT) ga tayyorlanish uchun bepul platforma: adaptiv mashq testlari, ball simulyatori, Desmos va grammatika strategiyalari hamda shaxsiy o'quv reja. O'zbekistonlik abituriyentlar va o'qituvchilar uchun." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://komilovichr2009-collab.github.io/#website","url":"https://komilovichr2009-collab.github.io/","name":"SAT Warriors","inLanguage":"uz"},{"@type":"EducationalOrganization","@id":"https://komilovichr2009-collab.github.io/#org","name":"SAT Warriors","url":"https://komilovichr2009-collab.github.io/","description":"SAT Warriors — Digital SAT (DSAT) ga tayyorlanish uchun bepul platforma: adaptiv mashq testlari, ball simulyatori, Desmos va grammatika strategiyalari hamda shaxsiy o'quv reja. O'zbekistonlik abituriyentlar va o'qituvchilar uchun."}]}</script>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet" />
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            cobalt: {
+              50: '#EEF5FF',
+              100: '#D9E8FF',
+              500: '#0B63F6',
+              600: '#0052D4',
+              700: '#0041A8',
+              800: '#003285',
+            },
+            navy: {
+              950: '#060B19',
+              900: '#0B132B',
+              800: '#131F3F',
+              700: '#1C2E59',
+            },
+            gold: {
+              400: '#FACC15',
+              500: '#EAB308',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="bg-white text-slate-900 dark:bg-navy-950 dark:text-slate-100 font-sans antialiased selection:bg-cobalt-600 selection:text-white">
+
+  <!-- Toast Notification Container (Replaces alert()) -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-[100] flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- =====================================================================
+       VIEW 1: PUBLIC LANDING PAGE (SAT WARRIORS BRAND IDENTITY)
+  ====================================================================== -->
+  <div id="landing-view" class="min-h-screen flex flex-col">
+    <!-- Hero Wrapper with Top Pill Navigation -->
+    <div class="hero-sky-gradient relative overflow-hidden pb-16 lg:pb-24">
+      <!-- Top Navbar -->
+      <header class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-4 flex items-center justify-between gap-4 relative z-20">
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-2.5 group">
+          <div class="w-14 h-14 rounded-xl overflow-hidden bg-navy-950 shadow-lg ring-1 ring-blue-400/40 group-hover:scale-105 transition-transform"><img src="data:image/webp;base64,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" alt="SAT Warriors logo" class="object-contain rounded-xl" /></div>
+          <div class="leading-none">
+            <span class="font-black text-base tracking-tight uppercase block text-slate-950 dark:text-white">SAT WARRIORS</span>
+            <span class="font-bold text-[10px] tracking-widest uppercase text-slate-700 dark:text-slate-300">DIGITAL SAT PREP</span>
+          </div>
+        </a>
+
+        <!-- Center Pill Navigation -->
+        <nav class="hidden md:flex items-center gap-1.5">
+          <a href="#for-whom" class="px-5 py-2.5 rounded-full bg-white/80 hover:bg-white dark:bg-navy-900/80 dark:hover:bg-navy-900 text-slate-800 dark:text-slate-200 text-sm font-semibold shadow-sm backdrop-blur-md border border-white/60 dark:border-slate-800 transition-all">For whom</a>
+          <a href="#features" class="px-5 py-2.5 rounded-full bg-white/80 hover:bg-white dark:bg-navy-900/80 dark:hover:bg-navy-900 text-slate-800 dark:text-slate-200 text-sm font-semibold shadow-sm backdrop-blur-md border border-white/60 dark:border-slate-800 transition-all">Features</a>
+          <a href="#pricing" class="px-5 py-2.5 rounded-full bg-white/80 hover:bg-white dark:bg-navy-900/80 dark:hover:bg-navy-900 text-slate-800 dark:text-slate-200 text-sm font-semibold shadow-sm backdrop-blur-md border border-white/60 dark:border-slate-800 transition-all">Pricing Plans</a>
+          <a href="#faq" class="px-5 py-2.5 rounded-full bg-white/80 hover:bg-white dark:bg-navy-900/80 dark:hover:bg-navy-900 text-slate-800 dark:text-slate-200 text-sm font-semibold shadow-sm backdrop-blur-md border border-white/60 dark:border-slate-800 transition-all">FAQ</a>
+        </nav>
+
+        <!-- Right Auth / Workspace Buttons -->
+        <div class="flex items-center gap-2.5">
+          <button id="landing-theme-btn" aria-label="Toggle Theme" class="p-2.5 rounded-full bg-white/80 hover:bg-white dark:bg-navy-900/80 text-slate-800 dark:text-slate-200 shadow-sm border border-white/60 dark:border-slate-800 transition-all">
+            <i data-lucide="moon" class="w-4 h-4 hidden dark:block text-gold-400"></i>
+            <i data-lucide="sun" class="w-4 h-4 block dark:hidden"></i>
+          </button>
+
+          <!-- Guest State CTA -->
+          <div id="landing-guest-actions" class="flex items-center gap-2">
+            <button type="button" onclick="openAuthView('signin')" class="px-6 py-2.5 rounded-full bg-slate-950 hover:bg-slate-800 dark:bg-white dark:hover:bg-slate-100 text-white dark:text-slate-950 text-sm font-bold shadow-md transition-all hover:scale-[1.02] active:scale-95">
+              Sign In
+            </button>
+          </div>
+
+          <!-- Signed-In State Pill -->
+          <div id="landing-user-actions" class="hidden items-center gap-2">
+            <button type="button" onclick="enterWorkspace()" class="px-5 py-2.5 rounded-full bg-cobalt-600 hover:bg-cobalt-700 text-white text-sm font-bold shadow-md flex items-center gap-2 transition-all">
+              <span>Open LMS Dashboard</span>
+              <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Hero Main Split Layout -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 lg:pt-16">
+        <div class="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+          <!-- Left Column: Bold Display Typography -->
+          <div class="lg:col-span-5 space-y-6 z-10">
+            <h1 class="text-5xl sm:text-6xl lg:text-[64px] font-extrabold tracking-tight text-slate-950 dark:text-white leading-[1.04]">
+              Digital SAT<br/>
+              Learning<br/>
+              Management
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-700 dark:text-slate-300 leading-relaxed max-w-md font-medium">
+              A unified system for ambitious students and teachers that simplifies adaptive practice, score analytics, and Digital SAT (DSAT) preparation.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-3.5 pt-2">
+              <button type="button" onclick="openAuthView('signup')" class="px-7 py-3.5 rounded-full bg-slate-950 hover:bg-slate-800 dark:bg-cobalt-600 dark:hover:bg-cobalt-500 text-white font-bold text-sm sm:text-base shadow-lg flex items-center gap-2 transition-all hover:-translate-y-0.5">
+                <span>Get Started</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </button>
+
+              <a href="#features" class="px-7 py-3.5 rounded-full bg-transparent hover:bg-white/60 dark:hover:bg-navy-900/60 border border-slate-900/40 dark:border-slate-600 text-slate-950 dark:text-white font-bold text-sm sm:text-base transition-all">
+                Learn More
+              </a>
+            </div>
+
+            <!-- Quick Demo Hint -->
+            <div class="pt-2 flex items-center gap-2 text-xs font-semibold text-slate-700 dark:text-slate-400">
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+              <span>Instant access with Google or Email sign-in • 100% Free Student Tier</span>
+            </div>
+          </div>
+
+          <!-- Right Column: Floating Dashboard UI Mockup + Glass Metric Badges -->
+          <div class="lg:col-span-7 relative pt-6 pb-8">
+            <!-- Floating Metric Pill 1 (Top Center) -->
+            <div class="glass-metric animate-float-slow absolute -top-2 left-6 sm:left-24 z-30 rounded-2xl px-4 py-3 text-white flex items-center gap-3">
+              <div class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center">
+                <i data-lucide="clock" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <div class="text-sm sm:text-base font-extrabold leading-tight">4.6 hrs saved / week</div>
+                <div class="text-[11px] text-white/90 font-medium">on test prep & grading</div>
+              </div>
+            </div>
+
+            <!-- Floating Metric Pill 2 (Top Right) -->
+            <div class="glass-metric animate-float-delayed absolute top-8 -right-2 sm:right-2 z-30 rounded-2xl px-4 py-3 text-white">
+              <div class="text-sm sm:text-base font-extrabold leading-tight">1,200+ <span class="font-normal text-xs">tests</span></div>
+              <div class="text-[11px] text-white/90 font-medium">created & adaptive</div>
+            </div>
+
+            <!-- Floating Metric Pill 3 (Bottom Left) -->
+            <div class="glass-metric animate-float-delayed absolute -bottom-2 left-2 sm:left-8 z-30 rounded-2xl px-5 py-3.5 text-white">
+              <svg class="w-28 h-5 mb-1 text-white/90" viewBox="0 0 120 24" fill="none">
+                <path d="M2 16C14 8 22 20 34 12C46 4 54 18 66 10C78 2 88 16 100 11C108 8 114 12 118 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <div class="text-sm sm:text-base font-extrabold leading-tight">18,000+ in total</div>
+              <div class="text-[11px] text-white/90 font-medium">assignments completed</div>
+            </div>
+
+            <!-- Main App Window Preview Card -->
+            <div onclick="openAuthView('signin')" role="button" tabindex="0" aria-label="Open SAT Warriors Student Portal"
+                 class="cursor-pointer group rounded-3xl bg-white dark:bg-navy-900 border-4 border-white/80 dark:border-slate-800 shadow-2xl overflow-hidden grid grid-cols-12 min-h-[370px] transition-transform duration-300 hover:scale-[1.01]">
+              <!-- Mini Sidebar -->
+              <div class="col-span-4 sm:col-span-4 bg-white dark:bg-navy-950 border-r border-slate-100 dark:border-slate-800 p-4 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center gap-2 mb-6">
+                    <div class="w-8 h-8 rounded-lg overflow-hidden bg-navy-950"><img src="data:image/webp;base64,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" alt="SAT Warriors" class="w-full h-full object-cover" /></div>
+                    <span class="font-black text-xs uppercase tracking-tight">SAT WARRIORS</span>
+                  </div>
+                  <div class="space-y-1.5 text-xs font-semibold text-slate-600 dark:text-slate-400">
+                    <div class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl bg-cobalt-50 dark:bg-navy-800 text-cobalt-600 dark:text-white font-bold">
+                      <i data-lucide="layout-dashboard" class="w-3.5 h-3.5"></i>
+                      <span>Dashboard</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl">
+                      <i data-lucide="target" class="w-3.5 h-3.5"></i>
+                      <span>Practice</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl">
+                      <i data-lucide="bar-chart-2" class="w-3.5 h-3.5"></i>
+                      <span>Results</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl">
+                      <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
+                      <span>Question Bank</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl">
+                      <i data-lucide="trophy" class="w-3.5 h-3.5"></i>
+                      <span>Challenges</span>
+                    </div>
+                    <div class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl">
+                      <i data-lucide="award" class="w-3.5 h-3.5"></i>
+                      <span>Rankings</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="text-[11px] font-bold text-cobalt-600 dark:text-cobalt-400 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                  <span>Click to launch</span>
+                  <i data-lucide="arrow-right" class="w-3 h-3"></i>
+                </div>
+              </div>
+
+              <!-- Mini Main Dashboard Canvas -->
+              <div class="col-span-8 sm:col-span-8 bg-slate-50/70 dark:bg-navy-900 p-4 sm:p-5 space-y-4">
+                <!-- Blue Greeting Card -->
+                <div class="rounded-2xl bg-gradient-to-r from-cobalt-600 to-cobalt-500 text-white p-5 shadow-md">
+                  <div class="text-[10px] font-bold uppercase tracking-wider text-blue-100">SATURDAY, DECEMBER 12</div>
+                  <div class="text-xl sm:text-2xl font-extrabold mt-1">Good Morning, Alex</div>
+                  <div class="mt-4 flex flex-col items-start gap-1.5">
+                    <span class="px-5 py-2 rounded-full bg-cobalt-800/80 group-hover:bg-slate-950 text-xs font-bold transition-colors">
+                      Start today’s tasks
+                    </span>
+                    <span class="text-[11px] text-blue-100 pl-2">4 tasks waiting</span>
+                  </div>
+                </div>
+
+                <!-- Question of the Day Card -->
+                <div class="rounded-2xl bg-white dark:bg-navy-950 border border-slate-200/80 dark:border-slate-800 p-4 shadow-sm">
+                  <div class="flex items-center justify-between mb-1.5">
+                    <span class="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">QUESTION OF THE DAY</span>
+                    <span class="px-2 py-0.5 rounded-md bg-amber-100 dark:bg-gold-400/20 text-amber-800 dark:text-gold-300 text-[10px] font-bold">R&W • Module 2</span>
+                  </div>
+                  <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+                    To dye wool, Navajo (Diné) weaver Lillie Taylor uses plants and vegetables from Arizona, where she lives. For example, she achieved the deep reds and browns featured in her 2003 rug <em>In the Path of the Four Seasons</em>...
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Landing Page Sections: For Whom, Features, Pricing, FAQ -->
+    <section id="for-whom" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-cobalt-600 dark:text-cobalt-400">Built For Every Role</span>
+        <h2 class="text-3xl sm:text-4xl font-black tracking-tight mt-1">Who is SAT Warriors for?</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="rounded-3xl bg-slate-50 dark:bg-navy-900 border border-slate-200/80 dark:border-slate-800 p-7">
+          <div class="w-12 h-12 rounded-2xl bg-cobalt-600 text-white flex items-center justify-center mb-5">
+            <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-extrabold mb-2">Ambitious Students</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Aiming for 1450–1580+ for Ivy League, Top 50 US universities, or English-taught programs like NewUU. Get adaptive drills and Desmos shortcuts.
+          </p>
+        </div>
+        <div class="rounded-3xl bg-slate-50 dark:bg-navy-900 border border-slate-200/80 dark:border-slate-800 p-7">
+          <div class="w-12 h-12 rounded-2xl bg-slate-950 dark:bg-white text-white dark:text-slate-950 flex items-center justify-center mb-5">
+            <i data-lucide="users" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-extrabold mb-2">SAT Tutors & Instructors</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Save 4.6+ hours every week with automated Module 1 → Module 2 routing, instant score simulation, and structured study roadmaps.
+          </p>
+        </div>
+        <div class="rounded-3xl bg-slate-50 dark:bg-navy-900 border border-slate-200/80 dark:border-slate-800 p-7">
+          <div class="w-12 h-12 rounded-2xl bg-gold-400 text-slate-950 flex items-center justify-center mb-5">
+            <i data-lucide="building-2" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-extrabold mb-2">Prep Centers & Schools</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Centralize daily practice tasks, track student study streaks, and benchmark cohort readiness before official College Board test dates.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="py-16 sm:py-20 bg-slate-50/80 dark:bg-navy-900/40 border-y border-slate-200/70 dark:border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-cobalt-600 dark:text-cobalt-400">Platform Capabilities</span>
+            <h2 class="text-3xl sm:text-4xl font-black tracking-tight mt-1">Everything Inside Your Student Portal</h2>
+          </div>
+          <button type="button" onclick="openAuthView('signup')" class="self-start px-5 py-2.5 rounded-full bg-cobalt-600 hover:bg-cobalt-700 text-white text-sm font-bold transition-colors">
+            Create Free Account →
+          </button>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="p-6 rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+            <i data-lucide="sliders" class="w-7 h-7 text-cobalt-600 mb-4"></i>
+            <h3 class="font-extrabold text-base mb-1.5">400–1600 Score Simulator</h3>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300">Calculate percentiles, Hard Module 2 thresholds, and university scholarship tiers.</p>
+          </div>
+          <div class="p-6 rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+            <i data-lucide="zap" class="w-7 h-7 text-gold-500 mb-4"></i>
+            <h3 class="font-extrabold text-base mb-1.5">Adaptive Module-2 Drills</h3>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300">Solve authentic R&W and Math questions with immediate step-by-step rationales.</p>
+          </div>
+          <div class="p-6 rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+            <i data-lucide="trending-up" class="w-7 h-7 text-emerald-500 mb-4"></i>
+            <h3 class="font-extrabold text-base mb-1.5">Desmos & Grammar Hacks</h3>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300">Master regression shortcuts (~), slider tricks, and semicolon boundary rules.</p>
+          </div>
+          <div class="p-6 rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+            <i data-lucide="calendar-check" class="w-7 h-7 text-purple-500 mb-4"></i>
+            <h3 class="font-extrabold text-base mb-1.5">4/8/12-Week Roadmaps</h3>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300">Auto-generate a personalized prep schedule tailored to your target score.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="py-16 sm:py-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-xl mx-auto mb-12">
+        <span class="text-xs font-extrabold uppercase tracking-wider text-cobalt-600 dark:text-cobalt-400">Simple Pricing</span>
+        <h2 class="text-3xl sm:text-4xl font-black tracking-tight mt-1">Start Free, Upgrade Anytime</h2>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 p-8 flex flex-col justify-between">
+          <div>
+            <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-navy-800 text-xs font-extrabold">Student Starter</span>
+            <div class="my-4 flex items-baseline gap-1">
+              <span class="text-4xl font-black">$0</span>
+              <span class="text-sm text-slate-500">/ forever</span>
+            </div>
+            <ul class="space-y-3 text-sm text-slate-600 dark:text-slate-300 mt-6">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> Full Interactive Score Calculator</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> Daily Practice Quizzes & Explanations</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> Desmos & Grammar Cheat Sheets</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-500"></i> Study Streak & Countdown Tracker</li>
+            </ul>
+          </div>
+          <button type="button" onclick="openAuthView('signup')" class="mt-8 w-full py-3.5 rounded-full bg-slate-950 hover:bg-slate-800 dark:bg-white dark:text-slate-950 text-white font-bold text-sm transition-all">
+            Sign Up Free
+          </button>
+        </div>
+
+        <div class="rounded-3xl bg-cobalt-600 text-white p-8 shadow-xl flex flex-col justify-between relative overflow-hidden">
+          <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-gold-400 text-slate-950 text-[11px] font-black uppercase">Most Popular</div>
+          <div>
+            <span class="px-3 py-1 rounded-full bg-white/15 text-xs font-extrabold">1600 Cohort Pro</span>
+            <div class="my-4 flex items-baseline gap-1">
+              <span class="text-4xl font-black">$19</span>
+              <span class="text-sm text-blue-100">/ month</span>
+            </div>
+            <ul class="space-y-3 text-sm text-blue-50 mt-6">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-gold-400"></i> Everything in Student Starter</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-gold-400"></i> 15 Full-Length Adaptive Bluebook Mocks</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-gold-400"></i> Weekly Live Contests & Global Rankings</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-gold-400"></i> 1-on-1 Essay & Admissions Review</li>
+            </ul>
+          </div>
+          <button type="button" onclick="openAuthView('signup')" class="mt-8 w-full py-3.5 rounded-full bg-white hover:bg-blue-50 text-cobalt-700 font-extrabold text-sm transition-all">
+            Start 7-Day Free Trial
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="py-14 border-t border-slate-200 dark:border-slate-800 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-3xl font-black text-center mb-8">Frequently Asked Questions</h2>
+      <div class="space-y-4">
+        <div class="rounded-2xl bg-slate-50 dark:bg-navy-900 p-5 border border-slate-200/80 dark:border-slate-800">
+          <h3 class="font-extrabold text-sm sm:text-base">How do I access the full SAT Warriors LMS Dashboard?</h3>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1">Click <strong>Sign In</strong> or <strong>Get Started</strong> at the top, continue with Google or create an email/password account, and you will enter the interactive LMS dashboard immediately.</p>
+        </div>
+        <div class="rounded-2xl bg-slate-50 dark:bg-navy-900 p-5 border border-slate-200/80 dark:border-slate-800">
+          <h3 class="font-extrabold text-sm sm:text-base">Does this match the official Digital SAT adaptive format?</h3>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1">Yes! All timing (64 mins R&W, 70 mins Math), Module 2 difficulty thresholds, and Desmos graphing techniques reflect the current College Board Digital SAT.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="mt-auto border-t border-slate-200 dark:border-slate-800 py-8 text-center text-xs text-slate-500">
+      SAT Warriors • Digital SAT Learning Management System • Not affiliated with College Board.
+    </footer>
+  </div>
+
+
+  <!-- =====================================================================
+       VIEW 2: FULL-SCREEN SPLIT-SCREEN SIGN IN / SIGN UP VIEW (SCREENSHOT 2)
+  ====================================================================== -->
+  <div id="auth-view" class="hidden min-h-screen bg-white dark:bg-navy-950 p-2 sm:p-4 lg:p-5">
+    <div class="max-w-[1440px] mx-auto min-h-[calc(100vh-2.5rem)] grid lg:grid-cols-12 rounded-3xl overflow-hidden shadow-2xl border border-slate-200/80 dark:border-slate-800">
+
+      <!-- LEFT PANEL: COBALT BLUE BRANDING & SCORE TREND CARD -->
+      <div class="lg:col-span-6 bg-gradient-to-br from-cobalt-500 via-cobalt-600 to-cobalt-700 text-white p-8 sm:p-12 lg:p-16 flex flex-col justify-between relative overflow-hidden">
+        <!-- Ambient Radial Glow -->
+        <div class="pointer-events-none absolute -top-24 -left-24 w-96 h-96 bg-white/10 rounded-full blur-3xl"></div>
+        <div class="pointer-events-none absolute -bottom-24 -right-24 w-96 h-96 bg-cobalt-800/60 rounded-full blur-3xl"></div>
+
+        <!-- Top Brand Header + Back to Home -->
+        <div class="relative z-10 flex items-center justify-between">
+          <button type="button" onclick="showLandingView()" class="flex items-center gap-2.5 text-white hover:opacity-90 transition-opacity">
+            <div class="w-9 h-9 rounded-xl bg-white text-cobalt-600 flex items-center justify-center shadow-sm">
+              <svg class="w-5 h-5" viewBox="0 0 28 28" fill="none">
+                <path d="M4 5H24L20 11H14.5L11.5 23H5.5L8.5 11H4V5Z" fill="currentColor"/>
+              </svg>
+            </div>
+            <span class="font-extrabold text-xl tracking-tight">SATWarriors</span>
+          </button>
+
+          <button type="button" onclick="showLandingView()" class="text-xs font-bold px-3.5 py-2 rounded-full bg-white/15 hover:bg-white/25 transition-colors flex items-center gap-1.5">
+            <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i>
+            <span>Back to Home</span>
+          </button>
+        </div>
+
+        <!-- Center Value Proposition & Score Trend Card -->
+        <div class="relative z-10 my-10 lg:my-0 max-w-lg mx-auto text-center space-y-6">
+          <h2 class="text-3xl sm:text-4xl lg:text-[42px] font-black tracking-tight leading-[1.15]">
+            Your path to
+            <span class="inline-block border-b-4 border-sky-300 pb-0.5">SAT SUCCESS</span><br/>
+            <span class="inline-block border-b-4 border-sky-300 pb-0.5">STARTS HERE</span>.
+          </h2>
+
+          <p class="text-sm sm:text-base text-blue-100 leading-relaxed max-w-md mx-auto">
+            Full-length practice that mirrors test day, with analytics that show you exactly where the next points are.
+          </p>
+
+          <!-- White Score Trend Card (Exact Screenshot Inspiration) -->
+          <div class="bg-white text-slate-900 rounded-3xl p-6 shadow-2xl max-w-sm mx-auto text-left">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-xs font-bold text-slate-500">Score trend</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-700 font-mono text-xs font-extrabold">+210</span>
+            </div>
+            <div class="flex items-baseline gap-1.5 mb-5">
+              <span class="text-3xl sm:text-4xl font-black tracking-tight text-slate-950">1480</span>
+              <span class="text-sm font-bold text-slate-400">/ 1600</span>
+            </div>
+            <!-- Progression Bars -->
+            <div class="grid grid-cols-7 gap-2 items-end h-20 pt-2">
+              <div class="bg-cobalt-100 rounded-lg h-[38%]"></div>
+              <div class="bg-cobalt-100 rounded-lg h-[48%]"></div>
+              <div class="bg-cobalt-100 rounded-lg h-[44%]"></div>
+              <div class="bg-cobalt-100 rounded-lg h-[58%]"></div>
+              <div class="bg-cobalt-100 rounded-lg h-[55%]"></div>
+              <div class="bg-cobalt-100 rounded-lg h-[74%]"></div>
+              <div class="bg-cobalt-600 rounded-lg h-[96%] shadow-md"></div>
+            </div>
+          </div>
+
+          <!-- 3 Feature Pills with Yellow Dots -->
+          <div class="flex flex-wrap items-center justify-center gap-2 pt-2">
+            <span class="px-3.5 py-1.5 rounded-full bg-white text-slate-900 text-xs font-bold shadow-sm flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-gold-400"></span>
+              <span>Bluebook-style engine</span>
+            </span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white text-slate-900 text-xs font-bold shadow-sm flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-gold-400"></span>
+              <span>Full-length + diagnostic</span>
+            </span>
+            <span class="px-3.5 py-1.5 rounded-full bg-white text-slate-900 text-xs font-bold shadow-sm flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-gold-400"></span>
+              <span>Skill-level analytics</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Bottom Trust Footer -->
+        <div class="relative z-10 text-center text-xs text-blue-100/80">
+          Trusted by 18,000+ Digital SAT test-takers worldwide
+        </div>
+      </div>
+
+      <!-- RIGHT PANEL: WHITE SIGN IN / SIGN UP FORM -->
+      <div class="lg:col-span-6 bg-white dark:bg-navy-900 p-6 sm:p-12 lg:p-16 flex flex-col justify-center">
+        <div class="max-w-md w-full mx-auto space-y-6">
+
+          <!-- Top Segmented Pill Switcher (Sign in | Sign up) -->
+          <div class="grid grid-cols-2 p-1 rounded-full bg-slate-100 dark:bg-navy-800 border border-slate-200/80 dark:border-slate-700">
+            <button id="tab-signin" type="button" onclick="switchAuthMode('signin')"
+              class="py-2.5 rounded-full text-sm font-bold transition-all text-slate-600 dark:text-slate-300">
+              Sign in
+            </button>
+            <button id="tab-signup" type="button" onclick="switchAuthMode('signup')"
+              class="py-2.5 rounded-full text-sm font-bold transition-all bg-cobalt-600 text-white shadow-sm">
+              Sign up
+            </button>
+          </div>
+
+          <!-- Heading -->
+          <div>
+            <h2 id="auth-heading" class="text-2xl sm:text-3xl font-black tracking-tight text-slate-950 dark:text-white">Create your account</h2>
+            <p id="auth-subheading" class="text-sm text-slate-500 dark:text-slate-400 mt-1">Start your Digital SAT prep</p>
+          </div>
+
+          <!-- Continue with Google Button -->
+          <button id="google-signin-btn" type="button" onclick="signInWithRealGoogle()"
+            class="w-full py-3 px-4 rounded-full bg-white hover:bg-slate-50 dark:bg-navy-800 dark:hover:bg-navy-700 border border-slate-300 dark:border-slate-700 text-slate-800 dark:text-white font-bold text-sm shadow-sm flex items-center justify-center gap-3 transition-all active:scale-[0.99]">
+            <!-- Official Multicolor Google 'G' Logo -->
+            <svg class="w-5 h-5" viewBox="0 0 24 24">
+              <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/>
+              <path fill="#34A853" d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.13H1.02v3.14C3.05 21.2 7.24 24 12 24Z"/>
+              <path fill="#FBBC05" d="M5.03 14.04c-.25-.74-.39-1.54-.39-2.36 0-.82.14-1.62.39-2.36V6.18H1.02C.37 7.48 0 8.95 0 10.5s.37 3.02 1.02 4.32l4.01-3.14Z"/>
+              <path fill="#EA4335" d="M12 4.75c1.8 0 3.41.62 4.68 1.83l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.8 1.02 6.82l4.01 3.14c.98-2.94 3.73-5.21 6.97-5.21Z"/>
+            </svg>
+            <span id="google-btn-label">Continue with Google</span>
+          </button>
+
+          <!-- Divider -->
+          <div class="relative flex items-center py-1">
+            <div class="flex-grow border-t border-slate-200 dark:border-slate-700"></div>
+            <span id="auth-divider-text" class="flex-shrink mx-4 text-xs font-medium text-slate-400">or sign up with email</span>
+            <div class="flex-grow border-t border-slate-200 dark:border-slate-700"></div>
+          </div>
+
+          <!-- Email & Password Form -->
+          <form id="auth-form" class="space-y-4" novalidate>
+            <!-- Full Name (Sign Up Only) -->
+            <div id="field-fullname-wrap">
+              <label for="auth-fullname" class="block text-xs font-bold text-slate-800 dark:text-slate-200 mb-1.5">Full Name</label>
+              <input id="auth-fullname" type="text" placeholder="Alex Johnson"
+                class="w-full px-4 py-3 rounded-xl bg-white dark:bg-navy-800 border border-slate-300 dark:border-slate-700 text-sm focus:outline-none focus:border-cobalt-600 focus:ring-2 focus:ring-cobalt-600/20 transition-all" />
+            </div>
+
+            <!-- Email -->
+            <div>
+              <label for="auth-email" class="block text-xs font-bold text-slate-800 dark:text-slate-200 mb-1.5">Email</label>
+              <input id="auth-email" type="email" required placeholder="you@example.com"
+                class="w-full px-4 py-3 rounded-xl bg-white dark:bg-navy-800 border border-slate-300 dark:border-slate-700 text-sm focus:outline-none focus:border-cobalt-600 focus:ring-2 focus:ring-cobalt-600/20 transition-all" />
+            </div>
+
+            <!-- Password -->
+            <div>
+              <div class="flex items-center justify-between mb-1.5">
+                <label for="auth-password" class="block text-xs font-bold text-slate-800 dark:text-slate-200">Password</label>
+                <button id="forgot-pw-btn" type="button" onclick="showToast('Password reset link sent if email exists in our system!')" class="hidden text-xs font-semibold text-cobalt-600 hover:underline">Forgot password?</button>
+              </div>
+              <div class="relative">
+                <input id="auth-password" type="password" required placeholder="At least 8 characters"
+                  class="w-full px-4 py-3 pr-11 rounded-xl bg-white dark:bg-navy-800 border border-slate-300 dark:border-slate-700 text-sm focus:outline-none focus:border-cobalt-600 focus:ring-2 focus:ring-cobalt-600/20 transition-all" />
+                <button type="button" onclick="togglePasswordVisibility('auth-password', this)" aria-label="Toggle Password Visibility"
+                  class="absolute right-3.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 dark:hover:text-slate-200">
+                  <i data-lucide="eye" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Confirm Password (Sign Up Only) -->
+            <div id="field-confirm-wrap">
+              <label for="auth-confirm" class="block text-xs font-bold text-slate-800 dark:text-slate-200 mb-1.5">Confirm Password</label>
+              <div class="relative">
+                <input id="auth-confirm" type="password" placeholder="Repeat your password"
+                  class="w-full px-4 py-3 pr-11 rounded-xl bg-white dark:bg-navy-800 border border-slate-300 dark:border-slate-700 text-sm focus:outline-none focus:border-cobalt-600 focus:ring-2 focus:ring-cobalt-600/20 transition-all" />
+                <button type="button" onclick="togglePasswordVisibility('auth-confirm', this)" aria-label="Toggle Confirm Password Visibility"
+                  class="absolute right-3.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 dark:hover:text-slate-200">
+                  <i data-lucide="eye" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Error Message Box -->
+            <div id="auth-error-box" class="hidden rounded-xl bg-rose-50 dark:bg-rose-950/50 border border-rose-200 dark:border-rose-800 px-4 py-3 text-xs font-semibold text-rose-700 dark:text-rose-300"></div>
+
+            <!-- Submit Button -->
+            <button id="auth-submit-btn" type="submit"
+              class="w-full py-3.5 rounded-full bg-cobalt-600 hover:bg-cobalt-700 text-white font-bold text-sm shadow-lg shadow-cobalt-600/25 transition-all active:scale-[0.99] mt-2">
+              Create account
+            </button>
+          </form>
+
+          <div class="space-y-2">
+            <div class="text-center text-[11px] font-semibold text-slate-400">Firebase sozlanmagan bo‘lsa ham platformani ko‘rish mumkin</div>
+            <button id="demo-entry-btn" type="button" onclick="enterDemoWorkspace()" class="w-full py-3 rounded-full border border-cobalt-500/40 bg-cobalt-50 hover:bg-cobalt-100 dark:bg-navy-800 dark:hover:bg-navy-700 text-cobalt-700 dark:text-blue-200 font-extrabold text-sm transition-all">
+              Demo sifatida kirish — Dashboardni ochish
+            </button>
+          </div>
+
+          <!-- Bottom Mode Switch Prompt -->
+          <p class="text-center text-xs font-medium text-slate-500 dark:text-slate-400 pt-1">
+            <span id="auth-bottom-prompt">Already have an account?</span>
+            <button id="auth-bottom-link" type="button" onclick="toggleAuthMode()" class="font-bold text-cobalt-600 hover:underline ml-1">Sign in</button>
+          </p>
+
+          <!-- Custom .com Domain Firebase Setup Helper Link -->
+          <div class="pt-2 text-center">
+            <button type="button" onclick="openFirebaseSetupModal()" class="text-[11px] font-semibold text-slate-400 hover:text-cobalt-600 transition-colors inline-flex items-center gap-1">
+              <i data-lucide="settings" class="w-3 h-3"></i>
+              <span>Deploying to your own .com domain? Configure Firebase keys</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- =====================================================================
+       CUSTOM DOMAIN FIREBASE CONFIG MODAL (FOR .COM DEPLOYMENT)
+  ====================================================================== -->
+  <div id="firebase-setup-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4">
+    <div class="bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-xl bg-cobalt-600 text-white flex items-center justify-center">
+            <i data-lucide="key-round" class="w-4 h-4"></i>
+          </div>
+          <div>
+            <h3 class="font-extrabold text-base">Google orqali kirishni sozlash</h3>
+            <p class="text-[11px] text-slate-500">Google hisobingiz bilan kirish uchun bir martalik sozlama</p>
+          </div>
+        </div>
+        <button type="button" onclick="closeFirebaseSetupModal()" class="p-1.5 rounded-xl hover:bg-slate-100 dark:hover:bg-navy-800">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+        <strong>Bu xato emas:</strong> saytda hali Firebase loyiha maʼlumotlari ulanmagan. Haqiqiy Google login uchun Firebase loyihasi ulanishi shart. Demo tugmasi esa faqat platformani ko‘rish uchun. Firebase Console’da loyiha yarating, <strong>Project settings → Your apps → Web app</strong> bo‘limidan <code class="font-mono text-cobalt-600">firebaseConfig</code> ni nusxalang. So‘ng <strong>Authentication → Sign-in method → Google</strong> ni yoqing va domeningizni <strong>Authorized domains</strong> ga qo‘shing. Pastdagi maydonga config obyektini to‘liq joylang.
+      </p>
+
+      <textarea id="firebase-config-textarea" rows="6" placeholder='{
+  "apiKey": "AIzaSy...",
+  "authDomain": "your-project.firebaseapp.com",
+  "projectId": "your-project",
+  "storageBucket": "your-project.appspot.com",
+  "messagingSenderId": "123456789",
+  "appId": "1:123456789:web:abcdef"
+}' class="w-full p-3.5 rounded-2xl bg-slate-50 dark:bg-navy-950 border border-slate-200 dark:border-slate-700 font-mono text-xs focus:outline-none focus:border-cobalt-600"></textarea>
+
+      <div class="flex items-center justify-end gap-2 pt-2">
+        <button type="button" onclick="closeFirebaseSetupModal()" class="px-4 py-2.5 rounded-xl text-xs font-bold text-slate-500 hover:bg-slate-100 dark:hover:bg-navy-800">
+          Bekor qilish
+        </button>
+        <button type="button" onclick="saveCustomFirebaseConfig()" class="px-5 py-2.5 rounded-xl bg-cobalt-600 hover:bg-cobalt-700 text-white text-xs font-bold">
+          Saqlash va Google’ni ulash
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- =====================================================================
+       VIEW 3: AUTHENTICATED STUDENT LMS WORKSPACE (FULL SAT PREP HUB)
+  ====================================================================== -->
+  <div id="workspace-view" class="hidden min-h-screen bg-slate-50 dark:bg-navy-950 flex">
+
+    <!-- Left LMS Sidebar (Desktop) -->
+    <aside class="hidden lg:flex lg:w-64 lg:flex-col lg:fixed lg:inset-y-0 bg-white dark:bg-navy-900 border-r border-slate-200 dark:border-slate-800 p-5 justify-between z-30">
+      <div>
+        <!-- Brand -->
+        <div class="flex items-center justify-between mb-8">
+          <button type="button" onclick="showLandingView()" class="flex items-center gap-2.5 text-left">
+            <div class="w-10 h-10 rounded-xl overflow-hidden bg-navy-950 ring-1 ring-blue-400/40"><img src="data:image/webp;base64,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" alt="SAT Warriors logo" class="w-full h-full object-cover" /></div>
+            <div>
+              <span class="font-black text-sm uppercase tracking-tight block leading-none">SAT WARRIORS</span>
+              <span class="text-[10px] font-bold text-cobalt-600 dark:text-cobalt-400">Student LMS</span>
+            </div>
+          </button>
+        </div>
+
+        <!-- Sidebar Navigation -->
+        <nav class="space-y-1.5 text-sm font-semibold">
+          <a href="#ws-dashboard" class="ws-nav-link flex items-center gap-3 px-3.5 py-2.5 rounded-xl bg-cobalt-50 dark:bg-navy-800 text-cobalt-600 dark:text-white font-bold">
+            <i data-lucide="layout-dashboard" class="w-4 h-4"></i>
+            <span>Dashboard</span>
+          </a>
+          <a href="#ws-practice" class="ws-nav-link flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-navy-800">
+            <i data-lucide="zap" class="w-4 h-4"></i>
+            <span>Adaptive Practice</span>
+          </a>
+          <a href="#ws-calculator" class="ws-nav-link flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-navy-800">
+            <i data-lucide="sliders" class="w-4 h-4"></i>
+            <span>Score Simulator</span>
+          </a>
+          <a href="#ws-strategies" class="ws-nav-link flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-navy-800">
+            <i data-lucide="book-open" class="w-4 h-4"></i>
+            <span>Desmos & Grammar</span>
+          </a>
+          <a href="#ws-planner" class="ws-nav-link flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-navy-800">
+            <i data-lucide="calendar" class="w-4 h-4"></i>
+            <span>Study Plan</span>
+          </a>
+          <a href="#ws-vault" class="ws-nav-link flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-navy-800">
+            <i data-lucide="folder-down" class="w-4 h-4"></i>
+            <span>Resource Vault</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- User Profile Footer in Sidebar -->
+      <div class="pt-4 border-t border-slate-100 dark:border-slate-800 space-y-3">
+        <div class="flex items-center gap-3 p-2.5 rounded-2xl bg-slate-50 dark:bg-navy-950">
+          <img id="sidebar-photo" src="" alt="" class="hidden w-9 h-9 rounded-full object-cover shrink-0 border border-slate-200 dark:border-slate-700" />
+          <div id="sidebar-avatar" class="w-9 h-9 rounded-full bg-cobalt-600 text-white font-extrabold text-xs flex items-center justify-center shrink-0">AJ</div>
+          <div class="min-w-0 flex-1">
+            <div id="sidebar-username" class="text-xs font-extrabold truncate">Alex Johnson</div>
+            <div id="sidebar-email" class="text-[11px] text-slate-500 truncate">alex@gmail.com</div>
+          </div>
+        </div>
+
+        <div id="cloud-sync-badge" class="px-3 py-1.5 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-[11px] font-bold text-emerald-700 dark:text-emerald-300 flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span>Google Cloud Sync Active</span>
+        </div>
+
+        <button type="button" onclick="signOutUser()" class="w-full py-2.5 px-3 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-rose-50 hover:text-rose-600 hover:border-rose-200 dark:hover:bg-rose-950/40 text-xs font-bold flex items-center justify-center gap-2 transition-colors">
+          <i data-lucide="log-out" class="w-3.5 h-3.5"></i>
+          <span>Sign Out</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Area -->
+    <div class="flex-1 lg:pl-64 flex flex-col min-w-0">
+      <!-- Top Workspace Header -->
+      <header class="sticky top-0 z-20 bg-white/85 dark:bg-navy-950/85 backdrop-blur-xl border-b border-slate-200/80 dark:border-slate-800 px-4 sm:px-8 h-16 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <button type="button" onclick="showLandingView()" class="lg:hidden p-2 rounded-xl bg-slate-100 dark:bg-navy-800 text-xs font-bold">
+            ← Home
+          </button>
+          <div>
+            <span class="text-xs font-bold text-slate-400 uppercase tracking-wider hidden sm:inline">Digital SAT Workspace</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2.5">
+          <button type="button" onclick="toggleTheme()" aria-label="Toggle Dark Mode" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-navy-800 dark:hover:bg-navy-700 text-slate-700 dark:text-slate-200 transition-colors">
+            <i data-lucide="moon" class="w-4 h-4 hidden dark:block text-gold-400"></i>
+            <i data-lucide="sun" class="w-4 h-4 block dark:hidden"></i>
+          </button>
+          <button type="button" onclick="signOutUser()" class="lg:hidden px-3 py-2 rounded-xl bg-rose-50 text-rose-600 text-xs font-bold">
+            Sign Out
+          </button>
+        </div>
+      </header>
+
+      <!-- Workspace Content Container -->
+      <main class="max-w-6xl w-full mx-auto px-4 sm:px-8 py-8 space-y-12">
+
+        <!-- 1. DASHBOARD GREETING BANNER + COUNTDOWN & STREAK -->
+        <section id="ws-dashboard" class="grid lg:grid-cols-12 gap-6 items-stretch">
+          <!-- Cobalt Greeting Card (Inspired by Screenshot 1) -->
+          <div class="lg:col-span-7 rounded-3xl bg-gradient-to-br from-cobalt-600 via-cobalt-600 to-cobalt-800 text-white p-6 sm:p-8 shadow-xl flex flex-col justify-between relative overflow-hidden">
+            <div class="absolute -right-10 -bottom-10 w-56 h-56 bg-white/10 rounded-full blur-2xl pointer-events-none"></div>
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-blue-200">SATURDAY, DECEMBER 12, 2026</span>
+              <h2 id="ws-greeting" class="text-3xl sm:text-4xl font-black tracking-tight mt-1">Good Morning, Alex!</h2>
+              <p class="text-sm text-blue-100 mt-2 max-w-md">
+                You have 4 high-yield Digital SAT tasks ready today. Complete the Module-2 diagnostic to update your projected score.
+              </p>
+            </div>
+
+            <div class="pt-6 flex flex-wrap items-center gap-3">
+              <a href="#ws-practice" class="px-6 py-3 rounded-full bg-slate-950 hover:bg-slate-900 text-white font-bold text-sm shadow-md flex items-center gap-2 transition-all">
+                <span>Start today’s tasks</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <span class="text-xs font-semibold text-blue-100">4 tasks waiting</span>
+            </div>
+          </div>
+
+          <!-- Right Card: Test Countdown & Study Streak -->
+          <div class="lg:col-span-5 rounded-3xl bg-navy-900 text-white p-6 shadow-xl border border-slate-800 flex flex-col justify-between space-y-5">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-xs font-bold uppercase tracking-wider text-sky-400">Official Exam Countdown</span>
+                <select id="exam-date-select" aria-label="Select SAT Test Date" class="bg-navy-800 border border-slate-700 text-xs font-semibold rounded-xl px-2.5 py-1.5 text-slate-200 focus:outline-none">
+                  <option value="2027-03-13T08:00:00">March 13, 2027</option>
+                  <option value="2027-05-01T08:00:00">May 1, 2027</option>
+                  <option value="2027-06-05T08:00:00">June 5, 2027</option>
+                </select>
+              </div>
+              <div class="grid grid-cols-4 gap-2 text-center">
+                <div class="bg-navy-800 rounded-2xl p-2.5">
+                  <div id="cd-days" class="font-mono text-xl font-extrabold">--</div>
+                  <div class="text-[10px] uppercase text-slate-400">Days</div>
+                </div>
+                <div class="bg-navy-800 rounded-2xl p-2.5">
+                  <div id="cd-hours" class="font-mono text-xl font-extrabold text-sky-400">--</div>
+                  <div class="text-[10px] uppercase text-slate-400">Hrs</div>
+                </div>
+                <div class="bg-navy-800 rounded-2xl p-2.5">
+                  <div id="cd-mins" class="font-mono text-xl font-extrabold">--</div>
+                  <div class="text-[10px] uppercase text-slate-400">Min</div>
+                </div>
+                <div class="bg-navy-800 rounded-2xl p-2.5">
+                  <div id="cd-secs" class="font-mono text-xl font-extrabold text-gold-400">--</div>
+                  <div class="text-[10px] uppercase text-slate-400">Sec</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Daily Streak Check-In -->
+            <div class="rounded-2xl bg-navy-800/80 border border-slate-700/80 p-3.5">
+              <div class="flex items-center justify-between mb-2.5">
+                <div class="flex items-center gap-2">
+                  <i data-lucide="flame" class="w-5 h-5 text-gold-400 fill-gold-400"></i>
+                  <span class="text-xs font-extrabold">Streak: <span id="streak-count" class="text-gold-400 font-mono">7 Days</span></span>
+                </div>
+                <button id="checkin-btn" type="button" class="px-3 py-1.5 rounded-xl bg-gold-400 hover:bg-gold-500 text-navy-950 font-extrabold text-xs transition-all">
+                  + Log Today
+                </button>
+              </div>
+              <div id="streak-days-row" class="grid grid-cols-7 gap-1 text-center"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. ADAPTIVE MINI PRACTICE QUIZ -->
+        <section id="ws-practice" class="space-y-4">
+          <div class="flex flex-wrap items-end justify-between gap-2">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-cobalt-600 dark:text-cobalt-400">Today's Task #1</span>
+              <h2 class="text-2xl sm:text-3xl font-black tracking-tight">Module-2 Adaptive Practice Quiz</h2>
+            </div>
+            <div class="px-4 py-2 rounded-2xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 font-mono text-xs font-bold">
+              Quiz Score: <span id="quiz-score-badge" class="text-cobalt-600 dark:text-cobalt-400">0 / 4</span>
+            </div>
+          </div>
+
+          <div class="rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-100 dark:border-slate-800">
+              <div class="flex items-center gap-2">
+                <span id="q-number" class="px-3 py-1 rounded-lg bg-cobalt-600 text-white font-mono text-xs font-extrabold">Q1 of 4</span>
+                <span id="q-domain" class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-navy-800 text-xs font-bold">Reading & Writing</span>
+              </div>
+              <span id="q-difficulty" class="text-xs font-bold text-amber-600 dark:text-gold-400">Difficulty: Hard</span>
+            </div>
+
+            <div class="py-6 space-y-5">
+              <div id="q-passage" class="p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-navy-950 border border-slate-200/80 dark:border-slate-800 text-sm sm:text-base leading-relaxed font-medium"></div>
+              <h3 id="q-prompt" class="text-base sm:text-lg font-extrabold"></h3>
+              <div id="q-options" class="grid gap-3"></div>
+              <div id="q-explanation" class="hidden rounded-2xl p-4 border text-sm leading-relaxed"></div>
+            </div>
+
+            <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+              <button id="quiz-reset-btn" type="button" class="text-xs font-bold text-slate-500 hover:text-slate-900 dark:hover:text-white flex items-center gap-1.5">
+                <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+                <span>Restart Quiz</span>
+              </button>
+              <button id="quiz-next-btn" type="button" disabled class="px-5 py-2.5 rounded-full bg-cobalt-600 disabled:bg-slate-200 dark:disabled:bg-navy-800 text-white disabled:text-slate-400 font-bold text-xs sm:text-sm flex items-center gap-2 transition-all">
+                <span>Next Question</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. INTERACTIVE SCORE CALCULATOR -->
+        <section id="ws-calculator" class="space-y-4">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-cobalt-600 dark:text-cobalt-400">Results & Analytics</span>
+            <h2 class="text-2xl sm:text-3xl font-black tracking-tight">Digital SAT Score Simulator</h2>
+          </div>
+
+          <div class="grid lg:grid-cols-12 gap-6 items-stretch">
+            <div class="lg:col-span-7 rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm space-y-6">
+              <!-- R&W -->
+              <div class="space-y-2.5">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <label for="rw-slider" class="font-extrabold text-sm sm:text-base block">Reading & Writing</label>
+                    <span class="text-xs text-slate-500">54 Questions • 64 Mins</span>
+                  </div>
+                  <span id="rw-val" class="font-mono text-2xl sm:text-3xl font-black text-cobalt-600 dark:text-cobalt-400">710</span>
+                </div>
+                <input id="rw-slider" type="range" min="200" max="800" step="10" value="710" class="w-full sat-slider bg-slate-200 dark:bg-navy-800" />
+              </div>
+
+              <!-- Math -->
+              <div class="space-y-2.5">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <label for="math-slider" class="font-extrabold text-sm sm:text-base block">Math (Desmos Enabled)</label>
+                    <span class="text-xs text-slate-500">44 Questions • 70 Mins</span>
+                  </div>
+                  <span id="math-val" class="font-mono text-2xl sm:text-3xl font-black text-gold-500">750</span>
+                </div>
+                <input id="math-slider" type="range" min="200" max="800" step="10" value="750" class="w-full sat-slider gold-thumb bg-slate-200 dark:bg-navy-800" />
+              </div>
+
+              <!-- Presets -->
+              <div class="flex flex-wrap gap-2 pt-2">
+                <button type="button" onclick="setScorePreset(620, 660)" class="px-3 py-1.5 rounded-full text-xs font-bold bg-slate-100 hover:bg-slate-200 dark:bg-navy-800">1280 Merit</button>
+                <button type="button" onclick="setScorePreset(690, 740)" class="px-3 py-1.5 rounded-full text-xs font-bold bg-slate-100 hover:bg-slate-200 dark:bg-navy-800">1430 Top 50 / NewUU</button>
+                <button type="button" onclick="setScorePreset(740, 780)" class="px-3 py-1.5 rounded-full text-xs font-bold bg-slate-100 hover:bg-slate-200 dark:bg-navy-800">1520 Ivy Tier</button>
+                <button type="button" onclick="setScorePreset(790, 800)" class="px-3 py-1.5 rounded-full text-xs font-bold bg-gold-400/20 text-amber-700 dark:text-gold-300">1590 Scholar</button>
+              </div>
+            </div>
+
+            <!-- Output Card -->
+            <div class="lg:col-span-5 rounded-3xl bg-navy-900 text-white p-6 sm:p-8 shadow-lg flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-bold uppercase text-sky-400">Composite</span>
+                  <span id="percentile-badge" class="px-2.5 py-1 rounded-full bg-cobalt-600/40 text-sky-200 text-xs font-bold">Top 3%</span>
+                </div>
+                <div class="my-4 flex items-baseline gap-2">
+                  <span id="total-score" class="font-mono text-5xl sm:text-6xl font-black">1460</span>
+                  <span class="text-lg font-bold text-slate-400">/ 1600</span>
+                </div>
+                <div class="w-full h-3 rounded-full bg-navy-950 overflow-hidden mb-5">
+                  <div id="score-progress-bar" class="h-full rounded-full bg-gradient-to-r from-cobalt-500 to-gold-400 transition-all duration-300" style="width: 88%;"></div>
+                </div>
+                <div class="rounded-2xl bg-navy-950/70 border border-slate-800 p-4">
+                  <div id="tier-title" class="text-sm font-extrabold text-gold-400 mb-1">Highly Competitive Range</div>
+                  <p id="tier-desc" class="text-xs text-slate-300 leading-relaxed"></p>
+                </div>
+              </div>
+              <div class="pt-4 mt-4 border-t border-slate-800 flex items-center justify-between text-xs">
+                <span class="text-slate-400">Adaptive Module 2:</span>
+                <span id="module2-status" class="font-bold text-emerald-400">Hard Module Unlocked ✓</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. STRATEGY CARDS (DESMOS & GRAMMAR) -->
+        <section id="ws-strategies" class="space-y-5">
+          <div class="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-cobalt-600 dark:text-cobalt-400">Question Bank & Hacks</span>
+              <h2 class="text-2xl sm:text-3xl font-black tracking-tight">High-Yield Desmos & Grammar Rules</h2>
+            </div>
+            <div class="inline-flex p-1 rounded-full bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800">
+              <button type="button" data-filter="all" class="strategy-tab px-4 py-1.5 rounded-full text-xs font-extrabold bg-cobalt-600 text-white">All</button>
+              <button type="button" data-filter="desmos" class="strategy-tab px-4 py-1.5 rounded-full text-xs font-bold text-slate-600 dark:text-slate-300">Desmos Math</button>
+              <button type="button" data-filter="rw" class="strategy-tab px-4 py-1.5 rounded-full text-xs font-bold text-slate-600 dark:text-slate-300">Grammar & R&W</button>
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+            <article data-category="desmos" class="strategy-card rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between">
+              <div>
+                <span class="px-2.5 py-1 rounded-full bg-gold-400/15 text-amber-700 dark:text-gold-400 text-[11px] font-extrabold">Desmos Regression</span>
+                <h3 class="text-base font-extrabold mt-3 mb-2">Instant Table Fit (<code class="font-mono text-cobalt-600">~</code>)</h3>
+                <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-4">Insert a table in Desmos and type the regression formula to find exact equations in 5 seconds.</p>
+              </div>
+              <div class="p-3 rounded-xl bg-slate-950 text-emerald-400 font-mono text-xs">y₁ ~ m·x₁ + b<br/>y₁ ~ a·x₁² + b·x₁ + c</div>
+            </article>
+
+            <article data-category="rw" class="strategy-card rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between">
+              <div>
+                <span class="px-2.5 py-1 rounded-full bg-cobalt-500/15 text-cobalt-700 dark:text-cobalt-300 text-[11px] font-extrabold">R&W • Boundaries</span>
+                <h3 class="text-base font-extrabold mt-3 mb-2">Period (.) = Semicolon (;)</h3>
+                <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-4">Both join two complete independent clauses. If two choices differ only by a period vs. semicolon, eliminate both immediately.</p>
+              </div>
+              <div class="p-3 rounded-xl bg-slate-100 dark:bg-navy-950 text-xs font-semibold">💡 Saves 30 seconds per boundary question.</div>
+            </article>
+
+            <article data-category="desmos" class="strategy-card rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between">
+              <div>
+                <span class="px-2.5 py-1 rounded-full bg-gold-400/15 text-amber-700 dark:text-gold-400 text-[11px] font-extrabold">Desmos Sliders</span>
+                <h3 class="text-base font-extrabold mt-3 mb-2">"No Solution" Constant <code class="font-mono">k</code></h3>
+                <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-4">Graph both equations and click "Add slider: k". Slide until lines are parallel (same slope, never intersect).</p>
+              </div>
+              <div class="p-3 rounded-xl bg-slate-950 text-sky-300 font-mono text-xs">Parallel → m₁ = m₂ (0 solutions)</div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 5. STUDY PLAN GENERATOR & RESOURCE VAULT -->
+        <section id="ws-planner" class="grid lg:grid-cols-12 gap-6">
+          <!-- Study Plan Builder -->
+          <div class="lg:col-span-7 rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <span class="text-xs font-extrabold uppercase tracking-wider text-cobalt-600 dark:text-cobalt-400">Roadmap</span>
+                <h2 class="text-xl sm:text-2xl font-black">Personalized Study Plan</h2>
+              </div>
+              <button id="copy-plan-btn" type="button" class="px-3.5 py-2 rounded-full bg-slate-100 hover:bg-slate-200 dark:bg-navy-800 text-xs font-bold flex items-center gap-1.5">
+                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                <span>Copy Plan</span>
+              </button>
+            </div>
+
+            <div class="grid sm:grid-cols-3 gap-3">
+              <select id="plan-target" aria-label="Target Score" class="rounded-xl bg-slate-50 dark:bg-navy-800 border border-slate-200 dark:border-slate-700 px-3 py-2.5 text-xs font-bold">
+                <option value="1350">Target: 1350+</option>
+                <option value="1450" selected>Target: 1450+</option>
+                <option value="1550">Target: 1550+</option>
+              </select>
+              <select id="plan-weeks" aria-label="Timeline" class="rounded-xl bg-slate-50 dark:bg-navy-800 border border-slate-200 dark:border-slate-700 px-3 py-2.5 text-xs font-bold">
+                <option value="4">4 Weeks Sprint</option>
+                <option value="8" selected>8 Weeks Mastery</option>
+                <option value="12">12 Weeks Full</option>
+              </select>
+              <button id="generate-plan-btn" type="button" class="rounded-xl bg-cobalt-600 hover:bg-cobalt-700 text-white text-xs font-bold py-2.5 px-4">
+                Update Plan
+              </button>
+            </div>
+
+            <div id="plan-phases-container" class="grid sm:grid-cols-2 gap-3"></div>
+          </div>
+
+          <!-- Downloadable Cheat Sheet Vault -->
+          <div id="ws-vault" class="lg:col-span-5 rounded-3xl bg-white dark:bg-navy-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm flex flex-col justify-between space-y-4">
+            <div>
+              <span class="text-xs font-extrabold uppercase tracking-wider text-cobalt-600 dark:text-cobalt-400">Downloads</span>
+              <h2 class="text-xl sm:text-2xl font-black mt-0.5">Cheat Sheet Vault</h2>
+              <p class="text-xs text-slate-500 mt-1">Instant printable study guides for offline practice.</p>
+            </div>
+
+            <div class="space-y-3">
+              <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-navy-950 border border-slate-200/80 dark:border-slate-800 flex items-center justify-between gap-2">
+                <div>
+                  <div class="text-sm font-extrabold">Desmos Command Sheet</div>
+                  <div class="text-[11px] text-slate-500">Regressions, circles & stats</div>
+                </div>
+                <button type="button" onclick="downloadResource('desmos')" class="px-3.5 py-2 rounded-xl bg-cobalt-600 hover:bg-cobalt-700 text-white text-xs font-bold shrink-0">
+                  Download
+                </button>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-navy-950 border border-slate-200/80 dark:border-slate-800 flex items-center justify-between gap-2">
+                <div>
+                  <div class="text-sm font-extrabold">Top SAT Vocab List</div>
+                  <div class="text-[11px] text-slate-500">High-frequency Module 2 words</div>
+                </div>
+                <button type="button" onclick="downloadResource('vocab')" class="px-3.5 py-2 rounded-xl bg-cobalt-600 hover:bg-cobalt-700 text-white text-xs font-bold shrink-0">
+                  Download
+                </button>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-navy-950 border border-slate-200/80 dark:border-slate-800 flex items-center justify-between gap-2">
+                <div>
+                  <div class="text-sm font-extrabold">Grammar Master Rules</div>
+                  <div class="text-[11px] text-slate-500">Punctuation & modifiers</div>
+                </div>
+                <button type="button" onclick="downloadResource('grammar')" class="px-3.5 py-2 rounded-xl bg-cobalt-600 hover:bg-cobalt-700 text-white text-xs font-bold shrink-0">
+                  Download
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+
+  <!-- =====================================================================
+       APPLICATION JAVASCRIPT (REAL FIREBASE GOOGLE OAUTH & FIRESTORE SYNC)
+  ====================================================================== -->
+  <script src="app.js"></script>
+</body>
+</html>

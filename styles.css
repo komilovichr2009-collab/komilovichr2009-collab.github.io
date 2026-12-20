@@ -1,0 +1,103 @@
+    /* SAT Warriors midnight-blue visual identity */
+    .hero-sky-gradient {
+      background: linear-gradient(155deg, #8AB4F8 0%, #C6DCFD 36%, #EEF4FE 72%, #FFFFFF 100%);
+    }
+    .dark .hero-sky-gradient {
+      background: linear-gradient(155deg, #091738 0%, #0C1E4A 45%, #060B19 100%);
+    }
+
+    /* Glass Floating Metric Card */
+    .glass-metric {
+      background: rgba(100, 149, 237, 0.72);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      box-shadow: 0 18px 38px -10px rgba(15, 42, 96, 0.25);
+    }
+
+    /* Custom Range Sliders */
+    input[type="range"].sat-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 10px;
+      border-radius: 999px;
+      outline: none;
+      cursor: pointer;
+    }
+    input[type="range"].sat-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #0052D4;
+      border: 3px solid #ffffff;
+      box-shadow: 0 4px 12px rgba(0, 82, 212, 0.45);
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+    input[type="range"].sat-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.12);
+    }
+    input[type="range"].sat-slider.gold-thumb::-webkit-slider-thumb {
+      background: #EAB308;
+      box-shadow: 0 4px 12px rgba(234, 179, 8, 0.45);
+    }
+
+    /* Subtle Float Animation */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .animate-float-slow {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+    .animate-float-delayed {
+      animation: floatSlow 6s ease-in-out 1.5s infinite;
+    }
+
+
+    /* SAT Warriors signature: midnight navy, electric blue, clean white */
+    :root { color-scheme: light; }
+    .hero-sky-gradient {
+      background:
+        radial-gradient(ellipse at 78% 18%, rgba(37, 99, 235, .30), transparent 38%),
+        radial-gradient(ellipse at 8% 82%, rgba(14, 165, 233, .15), transparent 35%),
+        linear-gradient(135deg, #06132D 0%, #0A1E43 54%, #102F66 100%);
+    }
+    .dark .hero-sky-gradient {
+      background:
+        radial-gradient(ellipse at 78% 18%, rgba(37, 99, 235, .24), transparent 38%),
+        linear-gradient(135deg, #030A18 0%, #07152F 58%, #0B2550 100%);
+    }
+    .hero-sky-gradient header nav a {
+      background: rgba(255,255,255,.10) !important;
+      color: #F8FAFC !important;
+      border-color: rgba(255,255,255,.16) !important;
+      backdrop-filter: blur(12px);
+    }
+    .hero-sky-gradient header nav a:hover { background: rgba(255,255,255,.18) !important; }
+    .hero-sky-gradient header > a > div:first-child {
+      background: #2563EB !important;
+      color: #fff !important;
+      box-shadow: 0 8px 24px rgba(37,99,235,.35);
+    }
+    .hero-sky-gradient header > a span:first-child { color: #fff !important; }
+    .hero-sky-gradient header > a span:last-child { color: #BFDBFE !important; }
+    .hero-sky-gradient h1 { color: #fff !important; }
+    .hero-sky-gradient p { color: #DCE8FA !important; }
+    .hero-sky-gradient .glass-metric {
+      background: rgba(18, 48, 94, .78);
+      border: 1px solid rgba(191,219,254,.22);
+      box-shadow: 0 20px 55px rgba(0,0,0,.22);
+    }
+    .hero-sky-gradient .bg-slate-950 { background-color: #2563EB !important; }
+    .hero-sky-gradient .hover\:bg-slate-800:hover { background-color: #1D4ED8 !important; }
+    .hero-sky-gradient .border-slate-900\/40 { border-color: rgba(219,234,254,.5) !important; }
+    .hero-sky-gradient .text-slate-950 { color: #fff !important; }
+    .hero-sky-gradient .text-slate-700 { color: #DCE8FA !important; }
+    .hero-sky-gradient .text-blue-100 { color: #DCE8FA !important; }
+    .glass-metric { border-radius: 18px; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    .ws-nav-link { transition: background .18s ease, color .18s ease, transform .18s ease; }
+    .ws-nav-link:hover { transform: translateX(2px); }
